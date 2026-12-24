@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "papergame",
+  "version": "1.0.0",
+  "name": "PaperGame Simulator",
+  "description": "Standalone, clearly labelled PaperGame simulation. Not connected to any server.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.papergame.PaperGameClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
